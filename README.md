@@ -4,7 +4,7 @@ Projeto de testes do **Urban Lunch**, aplicativo Android para pedir comida de re
 
 ## Objetivo
 
-Elaborar um checklist de testes a partir dos requisitos do aplicativo, executá-lo em um emulador Android e registrar os defeitos encontrados.
+Elaborar um checklist de testes a partir dos requisitos do aplicativo, executá-lo em um emulador Android e registrar os bugs encontrados.
 
 ## Escopo
 
@@ -34,7 +34,7 @@ Fluxo completo de pedido, em 6 áreas:
 ## Ferramentas
 
 - **Android Studio** (emulador Android, Pixel 5)
-- **Jira** (registro de defeitos)
+- **Jira** (registro de bugs)
 - **Google Sheets** (checklist e resultados)
 - Análise de requisitos e layouts (Figma)
 
@@ -47,7 +47,7 @@ Fluxo completo de pedido, em 6 áreas:
 - Criar checklists de teste mobile a partir de requisitos e layouts
 - Configurar emulador Android e instalar um aplicativo (APK) para testes
 - Testar mapas, listas, fluxos de pedido, rolagem de tela e mensagens de erro (inclusive permissão de geolocalização)
-- Registrar defeitos de forma clara e reproduzível
+- Registrar bugs de forma clara e reproduzível
 
 ## Melhorias Possíveis
 
