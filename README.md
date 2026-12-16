@@ -55,3 +55,5 @@ Fluxo completo de pedido, em 6 áreas:
 - Incluir testes de interrupção (ligação, perda de conexão, mudança de orientação)
 - Testar em dispositivos reais, além do emulador
 - Automatizar parte dos testes
+
+
